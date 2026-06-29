@@ -1,0 +1,211 @@
+{
+  "donors": [
+    {
+      "id": "D1",
+      "name": "Alex Johnson",
+      "bloodGroup": "O+",
+      "age": 29,
+      "weight": 72,
+      "contact": "+1 (555) 234-5678",
+      "email": "alex.j@example.com",
+      "lastDonationDate": "2026-05-10",
+      "status": "Ineligible",
+      "medicalHistory": "None"
+    },
+    {
+      "id": "D2",
+      "name": "Sarah Miller",
+      "bloodGroup": "A-",
+      "age": 34,
+      "weight": 58,
+      "contact": "+1 (555) 345-6789",
+      "email": "sarah.m@example.com",
+      "lastDonationDate": "2026-06-25",
+      "status": "Ineligible",
+      "medicalHistory": "Slightly low hemoglobin in past, resolved."
+    },
+    {
+      "id": "D3",
+      "name": "Michael Chen",
+      "bloodGroup": "B+",
+      "age": 42,
+      "weight": 85,
+      "contact": "+1 (555) 456-7890",
+      "email": "mchen@example.com",
+      "lastDonationDate": "2026-03-15",
+      "status": "Eligible",
+      "medicalHistory": "None"
+    },
+    {
+      "id": "D4",
+      "name": "Emily Watson",
+      "bloodGroup": "AB+",
+      "age": 25,
+      "weight": 61,
+      "contact": "+1 (555) 567-8901",
+      "email": "emily.w@example.com",
+      "lastDonationDate": "",
+      "status": "Eligible",
+      "medicalHistory": "First time donor"
+    },
+    {
+      "id": "D5",
+      "name": "David Davis",
+      "bloodGroup": "O-",
+      "age": 51,
+      "weight": 78,
+      "contact": "+1 (555) 678-9012",
+      "email": "ddavis@example.com",
+      "lastDonationDate": "2026-01-20",
+      "status": "Eligible",
+      "medicalHistory": "Hypertension (controlled)"
+    },
+    {
+      "id": "D6",
+      "name": "sabari",
+      "bloodGroup": "O+",
+      "age": 30,
+      "weight": 52,
+      "contact": "9943475119",
+      "email": "sabari@gmail.com",
+      "lastDonationDate": "2006-12-12",
+      "medicalHistory": "controlled",
+      "status": "Eligible"
+    },
+    {
+      "id": "D7",
+      "name": "joe",
+      "bloodGroup": "A+",
+      "age": 40,
+      "weight": 65,
+      "contact": "8888888888",
+      "email": "joe@gmail.com",
+      "lastDonationDate": "2015-12-12",
+      "medicalHistory": "None",
+      "status": "Eligible"
+    },
+    {
+      "id": "D8",
+      "name": "saha",
+      "bloodGroup": "AB-",
+      "age": 38,
+      "weight": 51,
+      "contact": "1234567891",
+      "email": "saha@gmail.co",
+      "lastDonationDate": "2011-11-11",
+      "medicalHistory": "controlled",
+      "status": "Eligible"
+    },
+    {
+      "id": "D9",
+      "name": "saha",
+      "bloodGroup": "B-",
+      "age": 45,
+      "weight": 62,
+      "contact": "1234567897",
+      "email": "saha@gmail.com",
+      "lastDonationDate": "2011-11-11",
+      "medicalHistory": "None",
+      "status": "Eligible"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "B1",
+      "donorId": "D1",
+      "bloodGroup": "O+",
+      "componentType": "Whole Blood",
+      "collectionDate": "2026-06-15",
+      "expiryDate": "2026-07-27",
+      "status": "Available"
+    },
+    {
+      "id": "B2",
+      "donorId": "D3",
+      "bloodGroup": "B+",
+      "componentType": "Red Blood Cells",
+      "collectionDate": "2026-06-10",
+      "expiryDate": "2026-07-22",
+      "status": "Available"
+    },
+    {
+      "id": "B3",
+      "donorId": "D5",
+      "bloodGroup": "O-",
+      "componentType": "Platelets",
+      "collectionDate": "2026-06-25",
+      "expiryDate": "2026-06-30",
+      "status": "Available"
+    },
+    {
+      "id": "B4",
+      "donorId": "D1",
+      "bloodGroup": "O+",
+      "componentType": "Plasma",
+      "collectionDate": "2026-05-10",
+      "expiryDate": "2027-05-10",
+      "status": "Available"
+    },
+    {
+      "id": "B5",
+      "donorId": "D2",
+      "bloodGroup": "A-",
+      "componentType": "Whole Blood",
+      "collectionDate": "2026-06-25",
+      "expiryDate": "2026-08-06",
+      "status": "Available"
+    }
+  ],
+  "requests": [
+    {
+      "id": "R1",
+      "hospitalName": "Metro General Hospital",
+      "bloodGroup": "O-",
+      "componentType": "Platelets",
+      "unitsRequired": 1,
+      "urgency": "Urgent",
+      "requestDate": "2026-06-26",
+      "status": "Pending"
+    },
+    {
+      "id": "R2",
+      "hospitalName": "St. Jude Children's Hospital",
+      "bloodGroup": "AB+",
+      "componentType": "Whole Blood",
+      "unitsRequired": 2,
+      "urgency": "Normal",
+      "requestDate": "2026-06-24",
+      "status": "Approved"
+    },
+    {
+      "id": "R3",
+      "hospitalName": "City Cardiology Center",
+      "bloodGroup": "B+",
+      "componentType": "Red Blood Cells",
+      "unitsRequired": 1,
+      "urgency": "Urgent",
+      "requestDate": "2026-06-27",
+      "status": "Pending"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "A1",
+      "donorId": "D1",
+      "donorName": "Alex Johnson",
+      "bloodGroup": "O+",
+      "date": "2026-07-02",
+      "time": "10:30",
+      "status": "Scheduled"
+    },
+    {
+      "id": "A2",
+      "donorId": "D4",
+      "donorName": "Emily Watson",
+      "bloodGroup": "AB+",
+      "date": "2026-07-05",
+      "time": "14:00",
+      "status": "Scheduled"
+    }
+  ]
+}
